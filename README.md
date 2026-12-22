@@ -30,10 +30,10 @@ More contributions coming soon. I'm always looking for beginner-friendly issues 
 
 ## ❤️ Support my work
 
-I'm a student building and contributing in my free time, and I'd be really grateful for any support. If something I've made or fixed helped you, you can sponsor me through **[GitHub Sponsors](https://github.com/sponsors/ashishvegesna-crypto)**.
+I'm a student building and contributing in my free time, and I'd be really grateful for any support. If something I've made or fixed helped you, you can sponsor me through **[GitHub Sponsors](https://github.com/sponsors/phnxash)**.
 
 Donations of any size are welcome. **Even a small, one-time sponsorship genuinely helps.** It lets me spend more of my time learning, building, and contributing to open source.
 
-[![Sponsor me on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ashishvegesna-crypto)
+[![Sponsor me on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/phnxash)
 
 Thank you for stopping by! 🙌
